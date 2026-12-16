@@ -1,139 +1,111 @@
 <p align="center">
-  <img src="docs/images/hero-banner.png" alt="Montic — Local-First AI Video Editor for macOS" width="100%" />
+  <img src="docs/images/montic-en.png" width="100%" alt="Montic — Cut video by editing text. Local video editing for Mac." />
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.ko.md">한국어</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/latest/download/Montic-arm64.dmg"><img src="docs/images/download-macos.svg" width="240" alt="Download for macOS" /></a>
   <br>
-  <a href="https://montic.me">montic.me</a> · <a href="https://montic.me/en">EN</a> · <a href="https://montic.me/ja">日本語</a> · <a href="https://github.com/mindsurf0176/editstyle">EditStyle v0.3.0</a>
+  Apple Silicon · macOS 13+ · Apple notarized
 </p>
 
 <p align="center">
-  <a href="#download"><img src="https://img.shields.io/badge/Platform-macOS%2013%2B%20%7C%20Apple%20Silicon-18181B?style=flat-square&labelColor=09090B" alt="Platform: macOS 13+ | Apple Silicon" /></a>
-  <a href="#download"><img src="https://img.shields.io/badge/Apple-Notarized%20%C2%B7%20Developer%20ID-18181B?style=flat-square&labelColor=09090B" alt="Apple Notarized · Developer ID" /></a>
-  <a href="#editstyle"><img src="https://img.shields.io/badge/EditStyle-v0.3.0%20%C2%B7%2011%20Presets-18181B?style=flat-square&labelColor=09090B" alt="EditStyle v0.3.0 · 11 Presets" /></a>
-  <a href="#montic-mcp"><img src="https://img.shields.io/badge/MCP-Built--in%20Local%20Server-18181B?style=flat-square&labelColor=09090B" alt="MCP: Built-in Local Server" /></a>
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.1" /></a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1">v0.7.1</a> · <a href="#download">Install &amp; verify</a> · <a href="https://montic.me/en">montic.me</a> · <a href="README.ko.md">한국어</a>
 </p>
-
-<p align="center">
-  <a href="#why-montic">Why Montic</a> ·
-  <a href="#editor-ui">Workspace</a> ·
-  <a href="#editstyle">EditStyle</a> ·
-  <a href="#montic-mcp">Montic MCP</a> ·
-  <a href="#studio-tools">Studio Tools</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="#download">Download</a>
-</p>
-
----
-
-# Montic — Cut by Script, Style by Rules, Automate with Agents
-
-**Montic** is a local-first AI video editing studio for macOS. Instead of forcing you to upload raw footage to the cloud or lock into a single SaaS workflow, Montic keeps **core 4K editing, speech transcription, speaker diarization, 9:16 Shorts reframing, and watermark-free exports 100% local and free (0 credits)**—and adds **portable [`EditStyle`](https://github.com/mindsurf0176/editstyle) rules**, **built-in Montic MCP**, and a **transparent AI credit gateway** when you want AI acceleration.
-
-> This repository distributes official Developer ID-signed and Apple-notarized release binaries (`DMG` / `ZIP`) and verification metadata. The main application source repository is private.
 
 <a id="why-montic"></a>
 
-## Why Montic
+**Montic** turns speech into an editable transcript on your Mac. Select a sentence, delete it, and the matching footage comes out of the timeline. Press **⌘Z** to bring it back.
 
-| Strength | How Montic Does It Differently |
-|---|---|
-| **Local-First, 0-Credit Core** | Timeline cuts, on-device transcription, offline speaker diarization, 720p/4K proxy playback, and watermark-free `MP4` / `SRT` / `VTT` / `TXT` exports run locally for free—source media never leaves your Mac. |
-| **Portable [`EditStyle`](https://github.com/mindsurf0176/editstyle) Rules** | Capture your pacing, cut rhythm, captions, dissolves, and BGM ducking in a human-readable `EDITSTYLE.md` file. Reuse the exact same editing style across projects or hand it straight to AI agents. |
-| **Agent-Native via Montic MCP** | Ships with a bundled local MCP server (**File → Montic MCP**). Connect Codex, Claude, or other MCP clients to propose batched edits, inspect diffs, approve, or undo the entire batch in one step. |
-| **Built for Real Short-Form & Long-Form** | Korean word-boundary caption wrapping, dual subtitles, batch 9:16 Shorts with subject-centered auto-reframe & safe zones, B-roll best-moment indexing, and 5-second A/B audio auditioning. |
-| **Predictable AI Billing & BYOK** | Cloud AI checks server credit quotes before running, stops on quote mismatch, automatically restores credits on failure, separates subscription rollover from top-up balances, and supports personal API keys (BYOK). |
+Transcription, speaker detection, 4K proxy editing and watermark-free exports run locally for free. Cloud image and video generation is optional. Montic shows the credit cost before you approve a request.
 
 <a id="editor-ui"></a>
 
-## Script-First Editing Workspace
+## From an interview to a vertical clip
 
-<p align="center">
-  <img src="docs/images/editor-showcase.webp" alt="Montic Script-Based Cut Editing, Speaker Diarization, and Timeline UI" width="100%" />
-</p>
+**Find the line.** Search the transcript or filter by speaker. Trim a false start, shorten a pause and check the cut against the original audio.
 
-- **Edit Video Like a Document**: Transcribe speech on-device and split speakers offline. Search dialogue, filter by speaker, and remove sentences, silences, or filler words—the timeline updates live with snapshot undo (`⌘Z`).
-- **Seamless 16:9 ↔ 9:16 Workflow**: Switch between standard horizontal editing and vertical `9:16` Shorts/Reels preview with subject-centered saliency framing and platform safe-zone overlays.
-- **No Forced Uploads**: Your raw clips and project files stay on local storage unless you explicitly invoke a cloud AI generation step.
+![Montic showing a Korean transcript beside the video preview and timeline](docs/images/editor-showcase.webp)
+
+**Frame the short.** Switch to 9:16, check the automatic crop and keep captions inside the safe zones for Shorts or Reels. Both screenshots show the same Korean-language project.
+
+![A vertical preview of the same coastal footage in Montic](docs/images/shorts.webp)
 
 <a id="editstyle"></a>
 
-## EditStyle v0.3.0 — Reusable Editing Rules as Code
+## Keep the same rhythm across episodes
 
-<p align="center">
-  <img src="docs/images/editstyle-timeline.svg" alt="EditStyle timeline plan — 2-second reaction zoom and subtitle timing" width="100%" />
-</p>
+[EditStyle](https://github.com/mindsurf0176/editstyle) stores your pacing, transitions, captions, motion and audio choices in one `EDITSTYLE.md` file. Start with [one of 11 presets](https://github.com/mindsurf0176/editstyle#11-presets) or draft a style from a reference clip.
 
-Montic natively integrates [**EditStyle v0.3.0**](https://github.com/mindsurf0176/editstyle), an open format that stores editing rhythm, transitions, motion, captions, and audio rules in a single `EDITSTYLE.md` document.
+For example, this two-second reaction shot zooms to **112%** in **0.16 seconds**. The caption appears just before the zoom ends and stays on screen for **1.1 seconds**.
 
-- **11 Built-In Presets**: Ready-to-use profiles across short-form and long-form formats—`Shorts Punchy`, `Shorts / Reels`, `Narrated Clean`, `Podcast Clip`, `Tech Review`, `Cinematic Calm`, `Cinematic`, `Vlog Casual`, `Cooking Show`, `Music Video`, and `Muhan Sangsa Reaction`.
-- **Extract, Save & Reuse**: Draft style profiles from reference clips, manage custom styles (CRUD) alongside **Brand Kits**, and apply consistent cuts, dissolves, caption styles, and BGM ducking across episodes.
-- **Shared Language for Humans & Agents**: Both Montic's UI and external AI agents (via Montic MCP) read the same `EDITSTYLE.md` profile, so automated edits follow your exact pacing instead of generic defaults.
+![EditStyle plan showing the zoom and caption on a two-second timeline](docs/images/editstyle-timeline.svg)
 
 <a id="montic-mcp"></a>
 
-## Montic MCP — Built-In Agentic Editing
+## Review edits with an AI agent
 
-Open **File → Montic MCP** inside any Montic project to copy the local connection settings—the MCP server and runtime are bundled directly inside the macOS app.
+Open **File → Montic MCP** in a video project. Copy the connection settings into a trusted MCP client such as Codex or Claude. Montic includes the local server and runtime.
 
-1. **Inspect**: External agents read project transcripts, speaker turns, and highlight candidates.
-2. **Plan with EditStyle**: Combine project context with `EDITSTYLE.md` rules to propose batched edits (cuts, fades, translations, `EditStyle` presets).
-3. **Review, Apply, or Batch-Undo**: Preview proposed timeline changes, apply them together, or roll back the entire batch in one step before exporting for YouTube, Shorts, or Reels.
+Try asking your agent to prepare a first cut.
 
-> Only connect trusted MCP clients and restrict shell/file write permissions when you want review-only agent access.
+> Find a 30-second exchange that makes sense on its own. Keep the pause before the answer. Show me the proposed cuts with timestamps and wait for my approval.
+
+Review the proposed changes, apply them together or undo the batch in one step. You can also ask for fades, translations and EditStyle presets.
+
+> External clients may receive project details and transcripts. For review-only access, restrict the client's shell and file permissions as well.
 
 <a id="studio-tools"></a>
 
-## All-in-One Studio Tools
+## Studio tools
 
-| Studio Module | Highlights |
+| Task | In Montic |
 |---|---|
-| **Script & Speech Cleanup** | On-device transcription, offline speaker diarization, filler/silence cleanup, Korean word-boundary caption wrapping, and dual-subtitle support |
-| **Shorts & Auto-Reframe** | Batch `9:16` Shorts generation, subject-centered auto-crop with saliency fallback, and safe-zone guides |
-| **Style & Brand Kits** | `EditStyle v0.3.0` import/export, 11 presets, custom style extraction/CRUD, dissolves, BGM ducking, and reusable Brand Kits |
-| **B-Roll Library** | Multi-frame best-moment indexing (`bestMoments`) and shared project B-roll library |
-| **Audio & Local Voices** | Audio enhancement with 5-second A/B auditioning and local TTS voice auditioning (Supertonic 2) |
-| **Animatic & Story** | Storyboard/animatic planning integrated directly into the editing workspace |
+| Clean up dialogue | Find filler words, shorten silences and compare audio changes in a five-second preview. |
+| Prepare captions | Wrap Korean text at word boundaries, add bilingual subtitles and export SRT, VTT or TXT. |
+| Organize footage | Index highlights across B-roll clips and reuse them in a project. |
+| Plan a sequence | Build a storyboard or animatic and preview local voices with Supertonic 2. |
+| Match an existing series | Reuse Brand Kits, dissolves and music ducking across edits. |
+| Export clips | Batch vertical cuts and export watermark-free MP4 files. |
 
 <a id="architecture"></a>
 
-## Architecture
+<details>
+<summary><strong>How local editing, agents and cloud services connect</strong></summary>
+
+Local editing works without a cloud generation request. For cloud tools, Montic checks the quoted cost before generation and restores credits if generation fails. Supported providers can also use your own API key.
 
 ```mermaid
-flowchart LR
-    UI["Montic macOS Studio
-Script · Shorts · EditStyle · Brand Kits · B-Roll · Audio · Animatic"] --> Local["Local Engine (0 Credits)
-On-Device STT · Diarization · 4K Proxy · MP4/SRT"]
-    UI --> Style["EditStyle v0.3.0
-Portable EDITSTYLE.md · 11 Presets · Brand Kits"]
-    UI --> MCP["Montic MCP (Bundled Local Server)
-Transcript Read · Batched Edits · Snapshot Undo"]
-    UI --> Gateway["Hybrid AI Credit Gateway
-Pre-Quote Check · Auto-Refund · Rollover Ledger · BYOK"]
-
-    MCP <--> Agent["External AI Agents (Codex · Claude)"]
-    Style -.-> MCP
-    Gateway --> Cloud["Cloud Image & Video Providers"]
+flowchart TD
+  App[Montic for macOS] --> Local[Local transcription, timeline and export]
+  App --> Style[EditStyle and Brand Kits]
+  App <--> MCP[Built-in MCP server]
+  Style -.-> MCP
+  MCP <--> Client[Connected agent]
+  App --> Credits[Credit check]
+  Credits --> Cloud[Cloud image and video providers]
 ```
+
+</details>
 
 <a id="download"></a>
 
-## Download & Verification (macOS)
+## Install and verify
 
-Download the latest signed & notarized release from [**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest) (`v0.7.1` · macOS 13 Ventura+ · Apple Silicon `arm64`).
+Open the DMG and drag **Montic** into **Applications**. If you prefer the ZIP, extract it and move the app to the same folder.
 
 | Asset | Purpose |
 |---|---|
-| `Montic-arm64.dmg` | Developer ID-signed & Apple-notarized macOS installer (`418 MB`) |
-| `Montic-0.7.1-arm64-mac.zip` | Signed & Apple-notarized app archive |
-| `SHA256SUMS.txt` | SHA-256 checksums for integrity verification |
+| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-arm64.dmg) | Developer ID-signed & Apple-notarized macOS installer (`418 MB`) |
+| [`Montic-0.7.1-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-0.7.1-arm64-mac.zip) | Signed & Apple-notarized app archive |
+| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/SHA256SUMS.txt) | SHA-256 checksums for integrity verification |
+
+To verify the DMG, save **SHA256SUMS.txt** beside it and run these commands in that folder.
 
 ```bash
-# 1. Verify SHA-256 checksum
-shasum -a 256 -c SHA256SUMS.txt
-
-# 2. Verify Apple Developer ID signature & notarization
+grep '  Montic-arm64[.]dmg$' SHA256SUMS.txt | shasum -a 256 -c -
 spctl -a -t open --context context:primary-signature -vv Montic-arm64.dmg
 ```
+
+This repository hosts official Developer ID–signed, Apple-notarized builds. The app source is private.
+
+[All releases](https://github.com/mindsurf0176/montic-releases/releases) · [Website](https://montic.me/en) · [한국어](README.ko.md) · [日本語](https://montic.me/ja)

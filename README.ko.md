@@ -3,27 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>한국어</strong>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/latest/download/Montic-arm64.dmg"><img src="docs/images/download-macos.svg" width="240" alt="macOS용 Montic 다운로드" /></a>
   <br>
-  <a href="https://montic.me">montic.me</a> · <a href="https://montic.me/en">EN</a> · <a href="https://montic.me/ja">日本語</a> · <a href="https://github.com/mindsurf0176/editstyle">EditStyle v0.3.0</a>
+  Apple Silicon · macOS 13 이상 · Apple 공증
 </p>
 
 <p align="center">
-  <a href="#download"><img src="https://img.shields.io/badge/Platform-macOS%2013%2B%20%7C%20Apple%20Silicon-18181B?style=flat-square&labelColor=09090B" alt="Platform: macOS 13+ | Apple Silicon" /></a>
-  <a href="#download"><img src="https://img.shields.io/badge/Apple-Notarized%20%C2%B7%20Developer%20ID-18181B?style=flat-square&labelColor=09090B" alt="Apple Notarized · Developer ID" /></a>
-  <a href="#editstyle"><img src="https://img.shields.io/badge/EditStyle-v0.3.0%20%C2%B7%2011%20Presets-18181B?style=flat-square&labelColor=09090B" alt="EditStyle v0.3.0 · 11 Presets" /></a>
-  <a href="#montic-mcp"><img src="https://img.shields.io/badge/MCP-Built--in%20Local%20Server-18181B?style=flat-square&labelColor=09090B" alt="MCP: Built-in Local Server" /></a>
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.1" /></a>
-</p>
-
-<p align="center">
-  <a href="#why-montic">핵심 강점</a> ·
-  <a href="#editor-ui">편집기 화면</a> ·
-  <a href="#editstyle">EditStyle</a> ·
-  <a href="#montic-mcp">Montic MCP</a> ·
-  <a href="#studio-tools">스튜디오 도구</a> ·
-  <a href="#architecture">아키텍처</a> ·
-  <a href="#download">설치 및 검증</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1">v0.7.1</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
 </p>
 
 ---
@@ -120,20 +106,19 @@ flowchart LR
 
 <a id="download"></a>
 
-## 설치 및 무결성 검증 (macOS)
+## 설치 및 검증
 
-[**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest)에서 서명·공증된 최신 버전을 다운로드하세요 (`v0.7.1` · macOS 13 Ventura 이상 · Apple Silicon `arm64`).
+DMG를 열고 Montic을 응용 프로그램 폴더로 드래그하세요. 파일을 검증하려면 설치 파일과 함께 체크섬 파일을 같은 폴더에 저장하세요.
 
 | 파일 | 설명 |
 |---|---|
-| `Montic-arm64.dmg` | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`418 MB`) |
-| `Montic-0.7.1-arm64-mac.zip` | 서명 및 공증 완료 앱 아카이브 |
-| `SHA256SUMS.txt` | 릴리즈 무결성 검증용 SHA-256 해시 |
+| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`418 MB`) |
+| [`Montic-0.7.1-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-0.7.1-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
+| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
+
+DMG가 있는 폴더에서 다음 명령을 실행하세요.
 
 ```bash
-# 1. SHA-256 체크섬 검증
-shasum -a 256 -c SHA256SUMS.txt
-
-# 2. Apple Developer ID 서명 및 공증 검증
+grep '  Montic-arm64[.]dmg$' SHA256SUMS.txt | shasum -a 256 -c -
 spctl -a -t open --context context:primary-signature -vv Montic-arm64.dmg
 ```
