@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1">v0.7.1</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.2">v0.7.2</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
 </p>
 
 ---
@@ -112,9 +112,9 @@ DMG를 열고 Montic을 응용 프로그램 폴더로 드래그하세요. 파일
 
 | 파일 | 설명 |
 |---|---|
-| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`418 MB`) |
-| [`Montic-0.7.1-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-0.7.1-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
-| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
+| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`410 MB`) |
+| [`Montic-0.7.2-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-0.7.2-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
+| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
 
 DMG가 있는 폴더에서 다음 명령을 실행하세요.
 

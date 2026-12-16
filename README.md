@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1">v0.7.1</a> · <a href="#download">Install</a> · <a href="https://montic.me/en">Website</a> · <a href="README.ko.md">한국어</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.2">v0.7.2</a> · <a href="#download">Install</a> · <a href="https://montic.me/en">Website</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 <a id="why-montic"></a>
@@ -95,9 +95,9 @@ Open the DMG and drag **Montic** into **Applications**. If you prefer the ZIP, e
 
 | Asset | Purpose |
 |---|---|
-| [**DMG**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-arm64.dmg) | Mac installer (418 MB) |
-| [**ZIP**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/Montic-0.7.1-arm64-mac.zip) | App archive |
-| [**SHA-256**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.1/SHA256SUMS.txt) | Checksums for both files |
+| [**DMG**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-arm64.dmg) | Mac installer (410 MB) |
+| [**ZIP**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-0.7.2-arm64-mac.zip) | App archive |
+| [**SHA-256**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/SHA256SUMS.txt) | Checksums for both files |
 
 To verify the DMG, save **SHA256SUMS.txt** beside it and run these commands in that folder.
 
