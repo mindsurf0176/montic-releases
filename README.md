@@ -13,7 +13,7 @@
   <a href="#download"><img src="https://img.shields.io/badge/Apple-Notarized%20%C2%B7%20Developer%20ID-18181B?style=flat-square&labelColor=09090B" alt="Apple Notarized · Developer ID" /></a>
   <a href="#editstyle"><img src="https://img.shields.io/badge/EditStyle-v0.3.0%20%C2%B7%2011%20Presets-18181B?style=flat-square&labelColor=09090B" alt="EditStyle v0.3.0 · 11 Presets" /></a>
   <a href="#montic-mcp"><img src="https://img.shields.io/badge/MCP-Built--in%20Local%20Server-18181B?style=flat-square&labelColor=09090B" alt="MCP: Built-in Local Server" /></a>
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.0"><img src="https://img.shields.io/badge/Release-v0.7.0-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.0" /></a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.1" /></a>
 </p>
 
 <p align="center">
@@ -122,12 +122,12 @@ Pre-Quote Check · Auto-Refund · Rollover Ledger · BYOK"]
 
 ## Download & Verification (macOS)
 
-Download the latest signed & notarized release from [**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest) (`v0.7.0` · macOS 13 Ventura+ · Apple Silicon `arm64`).
+Download the latest signed & notarized release from [**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest) (`v0.7.1` · macOS 13 Ventura+ · Apple Silicon `arm64`).
 
 | Asset | Purpose |
 |---|---|
 | `Montic-arm64.dmg` | Developer ID-signed & Apple-notarized macOS installer (`418 MB`) |
-| `Montic-0.7.0-arm64-mac.zip` | Signed & Apple-notarized app archive |
+| `Montic-0.7.1-arm64-mac.zip` | Signed & Apple-notarized app archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for integrity verification |
 
 ```bash

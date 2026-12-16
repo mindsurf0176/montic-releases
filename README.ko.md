@@ -13,7 +13,7 @@
   <a href="#download"><img src="https://img.shields.io/badge/Apple-Notarized%20%C2%B7%20Developer%20ID-18181B?style=flat-square&labelColor=09090B" alt="Apple Notarized · Developer ID" /></a>
   <a href="#editstyle"><img src="https://img.shields.io/badge/EditStyle-v0.3.0%20%C2%B7%2011%20Presets-18181B?style=flat-square&labelColor=09090B" alt="EditStyle v0.3.0 · 11 Presets" /></a>
   <a href="#montic-mcp"><img src="https://img.shields.io/badge/MCP-Built--in%20Local%20Server-18181B?style=flat-square&labelColor=09090B" alt="MCP: Built-in Local Server" /></a>
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.0"><img src="https://img.shields.io/badge/Release-v0.7.0-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.0" /></a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.1"><img src="https://img.shields.io/badge/Release-v0.7.1-F5F5F7?style=flat-square&labelColor=09090B" alt="Release v0.7.1" /></a>
 </p>
 
 <p align="center">
@@ -122,12 +122,12 @@ flowchart LR
 
 ## 설치 및 무결성 검증 (macOS)
 
-[**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest)에서 서명·공증된 최신 버전을 다운로드하세요 (`v0.7.0` · macOS 13 Ventura 이상 · Apple Silicon `arm64`).
+[**Releases**](https://github.com/mindsurf0176/montic-releases/releases/latest)에서 서명·공증된 최신 버전을 다운로드하세요 (`v0.7.1` · macOS 13 Ventura 이상 · Apple Silicon `arm64`).
 
 | 파일 | 설명 |
 |---|---|
 | `Montic-arm64.dmg` | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`418 MB`) |
-| `Montic-0.7.0-arm64-mac.zip` | 서명 및 공증 완료 앱 아카이브 |
+| `Montic-0.7.1-arm64-mac.zip` | 서명 및 공증 완료 앱 아카이브 |
 | `SHA256SUMS.txt` | 릴리즈 무결성 검증용 SHA-256 해시 |
 
 ```bash
