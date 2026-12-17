@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.3">v0.7.3</a> · <a href="#download">Install</a> · <a href="https://montic.me/en">Website</a> · <a href="README.ko.md">한국어</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.4">v0.7.4</a> · <a href="#download">Install</a> · <a href="https://montic.me/en">Website</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 <a id="why-montic"></a>
@@ -37,6 +37,8 @@ Transcription, speaker detection, 4K proxy editing and watermark-free exports ru
 [EditStyle](https://github.com/mindsurf0176/editstyle) stores your pacing, transitions, captions, motion and audio choices in one `EDITSTYLE.md` file. Start with [one of 11 presets](https://github.com/mindsurf0176/editstyle#11-presets) or draft a style from a reference clip.
 
 In **Edit Styles**, choose a file or paste a playable public YouTube link (up to one hour). Select the saved look in another project to apply caption styling, camcorder overlays and supported effects. The Mac app includes the analyzer. Caption styling needs editable text or WebVTT.
+
+Mix assets across 12 categories. Try captions from one reference and color from another, then export the color transform as a .cube LUT. Select a render to compare it with your reference and save an adjusted style separately.
 
 For example, this two-second reaction shot zooms to **112%** in **0.16 seconds**. The caption appears just before the zoom ends and stays on screen for **1.1 seconds**.
 
@@ -97,9 +99,9 @@ Open the DMG and drag **Montic** into **Applications**. If you prefer the ZIP, e
 
 | Asset | Purpose |
 |---|---|
-| [**DMG**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/Montic-arm64.dmg) | Mac installer (489 MB) |
-| [**ZIP**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/Montic-0.7.3-arm64-mac.zip) | App archive |
-| [**SHA-256**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/SHA256SUMS.txt) | Checksums for both files |
+| [**DMG**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/Montic-arm64.dmg) | Mac installer (489 MB) |
+| [**ZIP**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/Montic-0.7.4-arm64-mac.zip) | App archive |
+| [**SHA-256**](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/SHA256SUMS.txt) | Checksums for both files |
 
 To verify the DMG, save **SHA256SUMS.txt** beside it and run these commands in that folder.
 
