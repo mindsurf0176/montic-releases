@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.4">v0.7.4</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.8.0">v0.8.0</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
 </p>
 
 ---
@@ -57,6 +57,8 @@ Montic은 영상 편집 규칙을 `EDITSTYLE.md` 한 파일로 정의하는 오�
 편집 스타일에서 파일을 선택하거나 재생 가능한 공개 YouTube 링크(최대 1시간)를 입력하면 분석한 스타일이 내 보관함에 저장됩니다. 다른 프로젝트에서 불러와 자막 모양이나 캠코더 효과 등을 적용하세요. 자막 스타일에는 편집 가능한 텍스트 또는 WebVTT가 필요합니다.
 
 자막은 첫 번째 영상에서, 색감은 두 번째 영상에서 가져오는 식으로 12개 항목을 조합할 수 있습니다. 색감은 .cube LUT로 내보낼 수 있습니다. 렌더링한 영상을 선택하면 참조 영상과 비교하고 보정 스타일을 따로 저장할 수 있습니다.
+
+v0.8.0에서는 참조 영상 2~10개로 채널 스타일을 만들 수 있습니다. 대표 장면을 최대 세 번 렌더링해 비교하고 스타일 묶음을 공유하세요. 지원되는 영상 출력은 앱을 다시 시작해도 이어갈 수 있습니다. 이전 버전 사용자는 이번 버전을 직접 설치하면 이후 안정판 업데이트를 받을 수 있습니다.
 
 - **프리셋 11종 기본 제공**: `Shorts Punchy`, `Shorts / Reels`, `Narrated Clean`, `Podcast Clip`, `Tech Review`, `Cinematic Calm`, `Cinematic`, `Vlog Casual`, `Cooking Show`, `Music Video`, `무한상사 리액션`까지 숏폼·인터뷰·브이로그·리액션 스타일을 바로 적용할 수 있습니다.
 - **레퍼런스 추출 · 커스텀 저장 · 브랜드 킷**: 레퍼런스 영상에서 스타일 초안을 뽑고, 저장/삭제 CRUD와 **Brand Kits**를 묶어 디졸브·자막·BGM 더킹 톤을 시리즈 전체에 일관되게 유지합니다.
@@ -116,9 +118,9 @@ DMG를 열고 Montic을 응용 프로그램 폴더로 드래그하세요. 파일
 
 | 파일 | 설명 |
 |---|---|
-| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`489 MB`) |
-| [`Montic-0.7.4-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/Montic-0.7.4-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
-| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.4/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
+| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.8.0/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`489 MB`) |
+| [`Montic-0.8.0-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.8.0/Montic-0.8.0-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
+| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.8.0/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
 
 DMG가 있는 폴더에서 다음 명령을 실행하세요.
 
