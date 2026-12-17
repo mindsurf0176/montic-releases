@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.2">v0.7.2</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
+  <a href="https://github.com/mindsurf0176/montic-releases/releases/tag/v0.7.3">v0.7.3</a> · <a href="#download">설치 및 검증</a> · <a href="https://montic.me">montic.me</a> · <a href="README.md">English</a>
 </p>
 
 ---
@@ -53,6 +53,8 @@
 </p>
 
 Montic은 영상 편집 규칙을 `EDITSTYLE.md` 한 파일로 정의하는 오픈 포맷 [**EditStyle v0.3.0**](https://github.com/mindsurf0176/editstyle)과 네이티브로 연동됩니다.
+
+편집 스타일에서 파일을 선택하거나 재생 가능한 공개 YouTube 링크(최대 1시간)를 입력하면 분석한 스타일이 내 보관함에 저장됩니다. 다른 프로젝트에서 불러와 자막 모양이나 캠코더 효과 등을 적용하세요. 자막 스타일에는 편집 가능한 텍스트 또는 WebVTT가 필요합니다.
 
 - **프리셋 11종 기본 제공**: `Shorts Punchy`, `Shorts / Reels`, `Narrated Clean`, `Podcast Clip`, `Tech Review`, `Cinematic Calm`, `Cinematic`, `Vlog Casual`, `Cooking Show`, `Music Video`, `무한상사 리액션`까지 숏폼·인터뷰·브이로그·리액션 스타일을 바로 적용할 수 있습니다.
 - **레퍼런스 추출 · 커스텀 저장 · 브랜드 킷**: 레퍼런스 영상에서 스타일 초안을 뽑고, 저장/삭제 CRUD와 **Brand Kits**를 묶어 디졸브·자막·BGM 더킹 톤을 시리즈 전체에 일관되게 유지합니다.
@@ -112,9 +114,9 @@ DMG를 열고 Montic을 응용 프로그램 폴더로 드래그하세요. 파일
 
 | 파일 | 설명 |
 |---|---|
-| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`410 MB`) |
-| [`Montic-0.7.2-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/Montic-0.7.2-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
-| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.2/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
+| [`Montic-arm64.dmg`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/Montic-arm64.dmg) | Developer ID 서명 및 Apple 공증 완료 설치 파일 (`489 MB`) |
+| [`Montic-0.7.3-arm64-mac.zip`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/Montic-0.7.3-arm64-mac.zip) | 서명 및 공증 완료 앱 아카이브 |
+| [`SHA256SUMS.txt`](https://github.com/mindsurf0176/montic-releases/releases/download/v0.7.3/SHA256SUMS.txt) | 릴리즈 무결성 검증용 SHA-256 해시 |
 
 DMG가 있는 폴더에서 다음 명령을 실행하세요.
 
